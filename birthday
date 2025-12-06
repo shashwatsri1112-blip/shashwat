@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Proposial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to bottom, #ffecd2, #fcb69f);
+            color: #333;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+        }
+        .balloon {
+            position: absolute;
+            font-size: 2em;
+            animation: rise 5s linear infinite;
+        }
+        @keyframes rise {
+            from { bottom: -10%; opacity: 1; }
+            to { bottom: 100%; opacity: 0; }
+        }
+        .cake {
+            font-size: 3em;
+            margin: 20px auto;
+            animation: flicker 1s infinite alternate;
+        }
+        @keyframes flicker {
+            0% { text-shadow: 0 0 5px #ff0000; }
+            100% { text-shadow: 0 0 20px #ff0000; }
+        }
+        .message {
+            font-size: 2em;
+            margin-top: 50px;
+            opacity: 0;
+            animation: fadeIn 3s 7s forwards;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        .proposal {
+            font-size: 2.5em;
+            color: #d63384;
+            margin-top: 20px;
+            opacity: 0;
+            animation: fadeIn 3s 10s forwards;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Happy Birthday! 🎂</h1>
+    
+    <!-- Rising Balloons -->
+    <div class="balloon" style="left: 10%; animation-delay: 0s;">🎈</div>
+    <div class="balloon" style="left: 30%; animation-delay: 1s;">🎈</div>
+    <div class="balloon" style="left: 50%; animation-delay: 2s;">🎈</div>
+    <div class="balloon" style="left: 70%; animation-delay: 3s;">🎈</div>
+    <div class="balloon" style="left: 90%; animation-delay: 4s;">🎈</div>
+    
+    <!-- Flickering Cake -->
+    <div class="cake">🎂</div>
+    
+    <!-- Messages -->
+    <div class="message">Wishing you an amazing year ahead!</div>
+    <div class="proposal">💍 Will you marry me? 💕</div>
+    
+    <script>
+        // Optional: Add interactivity (e.g., click to restart)
+        document.addEventListener('click', () => {
+            location.reload(); // Restart animation on click
+        });
+    </script>
+</body>
+</html>
